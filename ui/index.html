@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SecretScan Studio</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <div class="brand"><span class="logo" aria-hidden="true">🛡️</span>
+    <div><h1>SecretScan Studio</h1><p data-i18n="tagline"></p></div>
+  </div>
+  <div class="lang" role="group" aria-label="Language">
+    <button id="lang-en" type="button">EN</button>
+    <button id="lang-fa" type="button">فارسی</button>
+  </div>
+</header>
+<main>
+  <section id="drop" tabindex="0" aria-label="drop zone">
+    <p class="drop-title" data-i18n="dropTitle"></p>
+    <p data-i18n="dropHint"></p>
+    <div class="row">
+      <button id="pick-folder" type="button" class="primary" data-i18n="pickFolder"></button>
+      <button id="pick-files" type="button" data-i18n="pickFiles"></button>
+    </div>
+    <p id="chosen" class="muted"></p>
+    <div id="progress-wrap" hidden>
+      <progress id="progress" max="100" value="0"></progress>
+      <p id="progress-text" class="muted"></p>
+    </div>
+  </section>
+
+  <section id="summary" hidden>
+    <h2 data-i18n="summary"></h2>
+    <div id="cards" class="cards"></div>
+    <div id="chart" aria-hidden="true"></div>
+    <p id="scan-meta" class="muted"></p>
+    <div class="row">
+      <input id="search" type="search" data-i18n-ph="searchPh">
+      <select id="severity-filter">
+        <option value="" data-i18n="allSeverities"></option>
+        <option value="critical">critical</option>
+        <option value="high">high</option>
+        <option value="medium">medium</option>
+        <option value="low">low</option>
+      </select>
+      <button id="export-json" type="button" data-i18n="exportJson"></button>
+      <button id="print" type="button" data-i18n="printReport"></button>
+      <button id="clean" type="button" class="danger" data-i18n="clean"></button>
+    </div>
+    <p id="clean-result" class="muted" role="status"></p>
+    <div class="table-wrap"><table>
+      <thead><tr>
+        <th data-i18n="colSeverity"></th><th data-i18n="colRule"></th>
+        <th data-i18n="colFile"></th><th data-i18n="colLine"></th><th data-i18n="colMasked"></th>
+      </tr></thead>
+      <tbody id="findings"></tbody>
+    </table></div>
+    <p id="empty-findings" class="muted" hidden data-i18n="noFindings"></p>
+  </section>
+
+  <section id="guide">
+    <h2 data-i18n="guideTitle"></h2>
+    <ol id="guide-steps"></ol>
+    <p class="muted" data-i18n="privacy"></p>
+  </section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

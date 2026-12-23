@@ -1,0 +1,3 @@
+[workspace]
+members = ["crates/scanner", "src-tauri"]
+resolver = "2"

@@ -1,0 +1,24 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "SecretScan Studio",
+  "version": "1.0.0",
+  "identifier": "io.github.cwrk43.secretscanstudio",
+  "build": { "frontendDist": "../ui" },
+  "app": {
+    "withGlobalTauri": true,
+    "windows": [
+      { "title": "SecretScan Studio", "width": 1100, "height": 760, "minWidth": 760, "minHeight": 540, "dragDropEnabled": true }
+    ],
+    "security": {
+      "csp": "default-src 'self'; style-src 'self'; script-src 'self'; img-src 'self' data:; connect-src ipc: http://ipc.localhost; object-src 'none'; base-uri 'none'; form-action 'none'"
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": "all",
+    "icon": ["icons/32x32.png", "icons/128x128.png", "icons/128x128@2x.png", "icons/icon.icns", "icons/icon.ico"],
+    "category": "Utility",
+    "shortDescription": "Graphical local secret scanner",
+    "longDescription": "Drag files or folders, scan locally for leaked API keys and tokens, see masked findings, and clean them with a backup. Bilingual English/Persian. No account, no telemetry, no network."
+  }
+}
