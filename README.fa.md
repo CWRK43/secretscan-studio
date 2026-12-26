@@ -1,8 +1,20 @@
-# SecretScan Studio
+<div dir="rtl" lang="fa">
 
-**اسکنر گرافیکی محلی راز با Rust و Tauri: بکشید، اسکن کنید، ماسک ببینید، پاک کنید. دوزبانه انگلیسی/فارسی.**
 
-[English](README.md) · نسخه خط فرمان: [SecretScan](https://github.com/CWRK43/secretscan) · همه ابزارها: [cwrk43.github.io](https://cwrk43.github.io/)
+<div align="center">
+
+# ◆ SecretScan Studio
+
+<p><strong>اسکنر گرافیکی محلی راز با Rust و Tauri — بکشید، اسکن کنید، ماسک ببینید، پاک کنید.</strong></p>
+
+<p><code>Rust + Tauri</code> <code>فقط محلی · بدون تله‌متری</code> <code>یافته‌ی ماسک‌شده</code> <code>EN / فارسی · راست‌چین واقعی</code> <code>MIT</code></p>
+
+<p>⬇️ <a href="https://github.com/CWRK43/secretscan-studio/releases"><strong>دانلود</strong></a> · <a href="https://github.com/CWRK43/secretscan">نسخه‌ی خط فرمان</a> · <a href="https://cwrk43.github.io/">همه‌ی ابزارها و آموزش‌ها</a> · <a href="README.md">English</a></p>
+
+</div>
+
+---
+
 
 فایل یا پوشه را رها کنید تا روی کامپیوتر خودتان برای کلید API، توکن و اعتبارنامه لو رفته بررسی شود؛ AWS، گیت‌هاب، گیت‌لب، اسلک، دیسکورد، تلگرام، Stripe، OpenAI، کلید خصوصی، JWT، رشته اتصال دیتابیس و رشته‌های آنتروپی بالا.
 
@@ -29,3 +41,5 @@
 - هسته اسکن با CLI مشترک و تست‌شده است؛ نصب‌کننده‌ها در CI ساخته می‌شوند.
 
 مجوز MIT.
+
+</div>

@@ -1,8 +1,18 @@
-# SecretScan Studio
 
-**Graphical local secret scanner in Rust (Tauri): drag, scan, mask, clean. Bilingual English/Persian.**
+<div align="center">
 
-[فارسی](README.fa.md) · CLI version: [SecretScan](https://github.com/CWRK43/secretscan) · All tools: [cwrk43.github.io](https://cwrk43.github.io/)
+# ◆ SecretScan Studio
+
+<p><strong>Graphical local secret scanner in Rust (Tauri) — drag, scan, mask, clean.</strong></p>
+
+<p><code>Rust + Tauri</code> <code>Local only · no telemetry</code> <code>Masked findings</code> <code>EN / فارسی · real RTL</code> <code>MIT</code></p>
+
+<p>⬇️ <a href="https://github.com/CWRK43/secretscan-studio/releases"><strong>Downloads</strong></a> · <a href="https://github.com/CWRK43/secretscan">CLI version</a> · <a href="https://cwrk43.github.io/">All tools &amp; guides</a> · <a href="README.fa.md">فارسی</a></p>
+
+</div>
+
+---
+
 
 Drop a file or folder, and SecretScan Studio checks it on your own computer for leaked API keys, tokens and credentials — AWS, GitHub, GitLab, Slack, Discord, Telegram, Stripe, OpenAI, private keys, JWTs, database connection strings and high-entropy strings.
 
